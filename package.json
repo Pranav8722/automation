@@ -1,0 +1,22 @@
+{
+  "name": "roofing-crm-automation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test --project=smoke",
+    "test:roofing": "playwright test --project=roofing",
+    "test:medical": "playwright test --project=medical",
+    "test:nextgen": "playwright test --project=nextgen",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "dotenv": "^17.2.3",
+    "typescript": "^5.9.3"
+  }
+}
